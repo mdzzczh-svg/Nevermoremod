@@ -1,0 +1,10 @@
+{
+  "nevermore:Necromastery": {
+    "NAME": "灵魂支配",
+    "FLAVOR": "你掌控了死亡的力量。",
+    "DESCRIPTIONS": [
+      "敌人死亡时，获得1点灵魂，",
+      "战斗结束后灵魂层数不会消失。"
+    ]
+  }
+}

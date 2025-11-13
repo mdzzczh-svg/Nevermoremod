@@ -1,0 +1,32 @@
+{
+  "nevermore:Strike": {
+    "NAME": "打击",
+    "DESCRIPTION": "造成 !D! 点伤害。",
+    "UPGRADE_DESCRIPTION": " 造成 !D! 点伤害。"
+  },
+  "nevermore:Desolator": {
+    "NAME": "黯灭",
+    "DESCRIPTION": "获得 !M! 层黯灭。*灵魂共鸣 额外获得1。",
+    "UPGRADE_DESCRIPTION": " 获得 !M! 层黯灭。*灵魂共鸣 额外获得1。"
+  },
+  "nevermore:Defend": {
+    "NAME": "防御",
+    "DESCRIPTION": "获得 !B! 点格挡。",
+    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。"
+  },
+  "nevermore:ShadowRuin": {
+    "NAME": "毁灭阴影",
+    "DESCRIPTION": "对所有敌人施加!M!层阴影。 NL 造成等同于阴影层数的伤害。",
+    "UPGRADE_DESCRIPTION": "对所有敌人施加!M!层阴影。 NL 造成等同于阴影层数的伤害。"
+  },
+  "nevermore:SoulStrike": {
+    "NAME": "灵魂打击",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 灵魂共鸣 : 额外造成3点伤害。",
+    "UPGRADE_DESCRIPTION": " 造成 !D! 点伤害。 NL 灵魂共鸣 : 额外造成3点伤害。"
+  },
+  "nevermore:DrainSoul": {
+    "NAME": "汲取灵魂",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 获得 !M! 点灵魂。",
+    "UPGRADE_DESCRIPTION": " 造成 !D! 点伤害。 NL 获得 !M! 点灵魂。"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nevermore:SoulPower": {
+    "NAME": "灵魂",
+    "DESCRIPTIONS": [
+      "当前拥有 #b",
+      " 点灵魂。灵魂是影魔力量的源泉，可用于强化技能与灵魂共鸣效果。"
+    ]
+  },
+
+  "nevermore:DesolatorPower": {
+    "NAME": "黯灭",
+    "DESCRIPTIONS": [
+      "名字中带有打击的牌额外造成",
+      " !M!点伤害。"
+    ]
+  },
+  "nevermore:ShadowRuinPower": {
+    "NAME": "阴影",
+    "DESCRIPTIONS": [
+      "每回合减少2层。",
+      "每回合减少2层。"
+    ]
+  }
+}

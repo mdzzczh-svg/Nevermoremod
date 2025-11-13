@@ -1,0 +1,10 @@
+{
+  "modid": "nevermore",
+  "name": "耐文摩尔",
+  "author_list": ["zyt"],
+  "description": "牛的",
+  "version": "0.0.3",
+  "sts_version": "12-22-2020",
+  "mts_version": "3.30.3",
+  "dependencies": ["basemod"]
+}
